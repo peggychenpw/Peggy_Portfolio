@@ -1,11 +1,11 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "b81a841ec0d9e2eb86eed995d130a8de",
+    "revision": "24f38bcaa2eaed0bc977c2ec3b9a0d61",
     "url": "/Peggy_Portfolio/index.html"
   },
   {
-    "revision": "37a84fbc726621072f16",
-    "url": "/Peggy_Portfolio/static/css/main.37a9e285.chunk.css"
+    "revision": "b4343b85610edbb4a8e1",
+    "url": "/Peggy_Portfolio/static/css/main.148decb5.chunk.css"
   },
   {
     "revision": "a43179b88841210d9908",
@@ -16,8 +16,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/Peggy_Portfolio/static/js/2.6a0465ee.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "37a84fbc726621072f16",
-    "url": "/Peggy_Portfolio/static/js/main.a4b70f9c.chunk.js"
+    "revision": "b4343b85610edbb4a8e1",
+    "url": "/Peggy_Portfolio/static/js/main.2f4a9273.chunk.js"
   },
   {
     "revision": "63baef99ed22c8bc3765",
